@@ -4,8 +4,6 @@ Predicting Formula 1 podium finishes using machine learning on 70+ years of race
 
 **Live Demo:** [f1-race-result-predictor.streamlit.app](https://f1-race-result-predictor.streamlit.app/)
 
-![App screenshot](images/app_screenshot.png)
-
 ---
 
 ## Project Overview
